@@ -1,0 +1,52 @@
+.refdeck-plugin-hotspot {
+    display: block;
+    margin: 0.8em 0;
+}
+
+.refdeck-plugin-hotspot-diagram {
+    display: block;
+    text-align: center;
+    overflow-x: auto;
+}
+
+.refdeck-plugin-hotspot-diagram svg {
+    max-width: 100%;
+    height: auto;
+}
+
+.refdeck-plugin-hotspot-region {
+    cursor: pointer;
+    transition: opacity 0.15s ease, filter 0.15s ease;
+    outline: none;
+}
+
+.refdeck-plugin-hotspot-region:hover,
+.refdeck-plugin-hotspot-region:focus-visible,
+.refdeck-plugin-hotspot-region.is-active {
+    opacity: 0.75;
+    filter: brightness(1.15) saturate(1.3);
+}
+
+.refdeck-plugin-hotspot-info {
+    margin-top: 0.6em;
+    padding: 0.6em 0.8em;
+    border-radius: var(--plugin-hotspot-radius, var(--radius, 6px));
+    background: var(--plugin-hotspot-info-background, rgba(127, 127, 127, 0.08));
+    border: 1px solid var(--plugin-hotspot-info-border, rgba(127, 127, 127, 0.2));
+    min-height: 1.4em;
+}
+
+.refdeck-plugin-hotspot-hint {
+    margin: 0;
+    color: var(--plugin-hotspot-hint-text, rgba(127, 127, 127, 0.8));
+    font-style: italic;
+}
+
+.refdeck-plugin-hotspot-label {
+    margin: 0 0 0.2em;
+    font-weight: 600;
+}
+
+.refdeck-plugin-hotspot-desc {
+    margin: 0;
+}

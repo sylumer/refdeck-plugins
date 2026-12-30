@@ -1,0 +1,5 @@
+.refdeck-plugin-timestamp {
+    font-variant-numeric: tabular-nums;
+    border-bottom: 1px dotted var(--fg, #1f2328);
+    cursor: help;
+}

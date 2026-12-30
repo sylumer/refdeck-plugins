@@ -1,0 +1,7 @@
+tagName: rot13
+id: com.thoughtasylum.rot13
+displayName: ROT13 Cipher
+description: "Scrambles text until you click it, for quiz answers, puzzle hints, and spoilers."
+version: "1.0"
+author: Stephen Millard
+authorWebsite:

@@ -1,0 +1,7 @@
+tagName: callout
+id: com.thoughtasylum.callout
+displayName: Callout
+description: "Puts a note, tip, warning, or danger message in a coloured box, so it stands out from the rest of the card."
+version: "1.0"
+author: Stephen Millard
+authorWebsite:

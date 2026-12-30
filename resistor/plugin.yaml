@@ -1,0 +1,7 @@
+tagName: resistor
+id: com.thoughtasylum.resistor
+displayName: Resistor Colour Bands
+description: "Works out a resistor's value from its colour bands, or the bands for a value. Includes a quiz and the older colour code."
+version: "1.0"
+author: Stephen Millard
+authorWebsite:

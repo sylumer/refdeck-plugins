@@ -1,0 +1,7 @@
+tagName: collapse
+id: com.thoughtasylum.collapse
+displayName: Collapsible Section
+description: "Hides part of a card until you click it, to keep long examples and extra detail out of the way."
+version: "1.0"
+author: Stephen Millard
+authorWebsite:

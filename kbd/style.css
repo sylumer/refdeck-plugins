@@ -1,0 +1,33 @@
+.refdeck-plugin-kbd {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3em;
+    font-family: inherit;
+}
+
+.refdeck-plugin-kbd kbd {
+    display: inline-block;
+    font: inherit;
+    font-size: 0.85em;
+    line-height: 1.4;
+    padding: 0.1em 0.5em;
+    color: var(--plugin-kbd-text-color, var(--fg, #1f2328));
+    background: var(--plugin-kbd-background, #f6f8fa);
+    border: 1px solid var(--plugin-kbd-border-color, rgba(27, 31, 36, 0.25));
+    border-bottom-width: 2px;
+    border-radius: var(--plugin-kbd-radius, var(--radius, 5px));
+    box-shadow: var(--plugin-kbd-shadow, inset 0 -1px 0 rgba(27, 31, 36, 0.1));
+}
+
+.refdeck-plugin-kbd kbd .refdeck-plugin-kbd-icon {
+    margin-right: 0.25em;
+}
+
+.refdeck-plugin-kbd kbd .refdeck-plugin-kbd-icon:only-child {
+    margin-right: 0;
+}
+
+.refdeck-plugin-kbd-sep {
+    color: var(--plugin-kbd-sep-color, var(--fg-muted, #656d76));
+    font-size: 0.85em;
+}

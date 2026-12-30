@@ -1,0 +1,58 @@
+.refdeck-plugin-collapse {
+    margin: 0.8em 0;
+    border: 1px solid var(--plugin-collapse-border-color, rgba(27, 31, 36, 0.15));
+    border-radius: var(--plugin-collapse-radius, var(--radius, 6px));
+    background: var(--plugin-collapse-background, transparent);
+    overflow: hidden;
+}
+
+.refdeck-plugin-collapse-summary {
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    padding: 0.5em 0.8em;
+    font-size: 0.9em;
+    font-weight: 600;
+    color: var(--plugin-collapse-summary-text, inherit);
+    background: var(--plugin-collapse-summary-background, rgba(127, 127, 127, 0.08));
+    user-select: none;
+}
+
+.refdeck-plugin-collapse-summary::-webkit-details-marker {
+    display: none;
+}
+
+.refdeck-plugin-collapse-summary::before {
+    content: "\25B6";
+    display: inline-block;
+    margin-right: 0.5em;
+    font-size: 0.75em;
+    transition: transform 0.15s ease;
+}
+
+.refdeck-plugin-collapse[open] > .refdeck-plugin-collapse-summary::before {
+    transform: rotate(90deg);
+}
+
+.refdeck-plugin-collapse-content {
+    margin: 0;
+    padding: 0.7em 0.9em;
+    overflow-x: auto;
+    color: var(--plugin-collapse-text, inherit);
+    line-height: 1.5;
+    border-top: 1px solid var(--plugin-collapse-border-color, rgba(27, 31, 36, 0.15));
+}
+
+.refdeck-plugin-collapse-content p {
+    margin: 0 0 0.6em;
+}
+
+.refdeck-plugin-collapse-content p:last-child {
+    margin-bottom: 0;
+}
+
+.refdeck-plugin-collapse-content code {
+    font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
+    font-size: 0.85em;
+}

@@ -1,0 +1,8 @@
+<!--
+  RefDeck's plugin loader requires a template.html per plugin folder, but this plugin has no
+  {highlight}...{/highlight} tag usage to support - it highlights every fenced code block on its
+  own (see plugin.yaml's appliesGlobally: true and README.md). This stub only exists to satisfy
+  the loader; if someone writes {highlight}...{/highlight} anyway, it just re-emits the content
+  unchanged rather than doing anything plugin-specific.
+-->
+{{content}}

@@ -1,0 +1,22 @@
+.refdeck-plugin-rot13 {
+    cursor: pointer;
+    font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
+    background: var(--plugin-rot13-background, rgba(127, 127, 127, 0.16));
+    border-radius: var(--plugin-rot13-radius, var(--radius, 4px));
+    padding: 0.05em 0.35em;
+    transition: filter 0.15s ease;
+}
+
+.refdeck-plugin-rot13:hover {
+    filter: brightness(1.15);
+}
+
+.refdeck-plugin-rot13:active {
+    filter: brightness(0.9);
+}
+
+/* Hides the raw (plain) text for the instant between page load and the
+   plugin script's first pass, which swaps it for the ciphered text. */
+.refdeck-plugin-rot13-pending {
+    visibility: hidden;
+}

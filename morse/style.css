@@ -1,0 +1,55 @@
+.refdeck-plugin-morse {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+    cursor: pointer;
+    padding: 0.15em 0.5em;
+    border-radius: var(--plugin-morse-radius, var(--radius, 4px));
+    background: var(--plugin-morse-background, rgba(127, 127, 127, 0.1));
+    transition: background 0.1s ease;
+}
+
+.refdeck-plugin-morse::before {
+    content: "";
+    width: 0.6em;
+    height: 0.6em;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: var(--plugin-morse-lamp-off, rgba(127, 127, 127, 0.35));
+    transition: background 0.05s ease, box-shadow 0.05s ease;
+}
+
+.refdeck-plugin-morse-lit::before {
+    background: var(--plugin-morse-lamp-on, #ffd60a);
+    box-shadow: 0 0 0.4em var(--plugin-morse-lamp-glow, rgba(255, 214, 10, 0.8));
+}
+
+.refdeck-plugin-morse-code {
+    font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
+    font-size: 0.85em;
+    letter-spacing: 0.05em;
+    /* Fixed dark "indicator panel" so the lit yellow always has the same
+       contrast against it, regardless of whether the app is in light or
+       dark mode - matching a physical Morse lamp's dark bezel. */
+    background: var(--plugin-morse-code-background, #1c1c1e);
+    color: var(--plugin-morse-text, rgba(255, 255, 255, 0.4));
+    padding: 0.1em 0.45em;
+    border-radius: var(--plugin-morse-radius, var(--radius, 4px));
+}
+
+.refdeck-plugin-morse-symbol {
+    transition: color 0.05s ease, text-shadow 0.05s ease;
+}
+
+.refdeck-plugin-morse-symbol-gap {
+    letter-spacing: 0.3em;
+}
+
+.refdeck-plugin-morse-symbol.refdeck-plugin-morse-lit {
+    color: var(--plugin-morse-lamp-on, #ffd60a);
+    text-shadow: 0 0 0.35em var(--plugin-morse-lamp-glow, rgba(255, 214, 10, 0.8));
+}
+
+.refdeck-plugin-morse-playing {
+    background: var(--plugin-morse-background-active, rgba(127, 127, 127, 0.18));
+}

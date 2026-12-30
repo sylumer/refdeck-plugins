@@ -1,0 +1,18 @@
+tagName: highlight
+id: com.thoughtasylum.highlight
+displayName: Syntax Highlight
+description: "Colours the code in every card to make it easier to read. There is no tag to add: just turn it on."
+version: "1.0"
+author: Stephen Millard
+authorWebsite:
+
+# Runs in every card, because it highlights ordinary fenced code blocks that have no tag.
+appliesGlobally: true
+
+# The library bundled in script.js, so Settings > Plugins can offer an update.
+vendor:
+  name: highlight.js
+  registry: npm
+  package: "@highlightjs/cdn-assets"
+  distPath: highlight.min.js
+  version: 11.11.1

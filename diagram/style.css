@@ -1,0 +1,23 @@
+.refdeck-plugin-diagram {
+    display: block;
+    margin: 0.8em 0;
+    overflow-x: auto;
+    text-align: center;
+}
+
+.refdeck-plugin-diagram svg {
+    max-width: 100%;
+    height: auto;
+}
+
+.refdeck-plugin-diagram-error {
+    display: block;
+    text-align: left;
+    padding: 0.6em 0.8em;
+    color: var(--plugin-diagram-error-text, #82181a);
+    background: var(--plugin-diagram-error-background, #ffebe9);
+    border: 1px solid var(--plugin-diagram-error-border, rgba(130, 24, 26, 0.3));
+    border-radius: var(--plugin-diagram-radius, var(--radius, 6px));
+    font-size: 0.85em;
+    white-space: pre-wrap;
+}

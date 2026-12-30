@@ -1,0 +1,52 @@
+.refdeck-plugin-callout {
+    margin: 0.8em 0;
+    padding: 0.7em 0.9em;
+    border-left: 4px solid var(--plugin-callout-accent, #444);
+    border-radius: var(--plugin-callout-radius, var(--radius, 6px));
+    background: var(--plugin-callout-background, rgba(127, 127, 127, 0.08));
+}
+
+.refdeck-plugin-callout-title {
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
+    font-weight: 700;
+    margin-bottom: 0.3em;
+    font-size: 0.92em;
+    color: var(--plugin-callout-accent, #444);
+}
+
+.refdeck-plugin-callout-icon {
+    font-size: 1em;
+    line-height: 1;
+}
+
+.refdeck-plugin-callout-body {
+    font-size: 0.92em;
+    line-height: 1.5;
+    color: var(--plugin-callout-text, inherit);
+}
+
+.refdeck-plugin-callout-body > :first-child {
+    margin-top: 0;
+}
+
+.refdeck-plugin-callout-body > :last-child {
+    margin-bottom: 0;
+}
+
+.refdeck-plugin-callout-note {
+    --plugin-callout-accent: var(--accent, #0a84ff);
+}
+
+.refdeck-plugin-callout-tip {
+    --plugin-callout-accent: #1a9c5c;
+}
+
+.refdeck-plugin-callout-warning {
+    --plugin-callout-accent: #c9871a;
+}
+
+.refdeck-plugin-callout-danger {
+    --plugin-callout-accent: #d1242f;
+}

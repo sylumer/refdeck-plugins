@@ -1,0 +1,74 @@
+tagName: math
+id: com.thoughtasylum.math
+displayName: MathJax Equation
+description: "Shows equations and chemical formulas, written in LaTeX and drawn by MathJax."
+version: "1.0"
+author: Stephen Millard
+authorWebsite:
+
+# Read by RefDeck's Settings -> Plugins "Check for Update", which rebuilds script.js from
+# prelude, distPath and extraComponents, in that order. Kept in sync with MATHJAX_VERSION by
+# scripts/update-mathjax-plugin.sh, which builds the same file by hand.
+vendor:
+  name: mathjax
+  registry: npm
+  package: mathjax
+  distPath: tex-svg.js
+  # MathJax reads its settings as it loads, so this has to come first.
+  prelude: "window.MathJax = { startup: { typeset: false }, tex: { packages: { '[+]': ['mhchem'] } } };"
+  version: 4.1.3
+  extraComponents:
+    - input/tex/extensions/mhchem.js
+    # Commands MathJax would otherwise fetch online when first used, such as \boldsymbol and
+    # \cancel. Keep this list, EXTENSIONS in scripts/update-mathjax-plugin.sh and
+    # BUNDLED_EXTENSIONS in render.src.js the same.
+    - input/tex/extensions/action.js
+    - input/tex/extensions/amscd.js
+    - input/tex/extensions/bbox.js
+    - input/tex/extensions/boldsymbol.js
+    - input/tex/extensions/braket.js
+    - input/tex/extensions/bussproofs.js
+    # cancel needs enclose first.
+    - input/tex/extensions/enclose.js
+    - input/tex/extensions/cancel.js
+    - input/tex/extensions/color.js
+    - input/tex/extensions/extpfeil.js
+    - input/tex/extensions/html.js
+    - input/tex/extensions/unicode.js
+    - input/tex/extensions/verb.js
+    # Separate npm package (scoped, not a path within `mathjax` itself) providing mhchem's
+    # reaction-arrow glyphs for the SVG font - see scripts/update-mathjax-plugin.sh for why this
+    # is needed on top of mhchem.js. Version tracks MathJax core's, kept in sync by the same
+    # script.
+    - "@mathjax/mathjax-mhchem-font-extension@4.1.3/svg.js"
+    # Less common glyphs, which MathJax would otherwise fetch online. Keep this list and
+    # FONT_FILES in scripts/update-mathjax-plugin.sh the same.
+    - "@mathjax/mathjax-newcm-font@4.1.3/svg/dynamic/script.js"
+    - "@mathjax/mathjax-newcm-font@4.1.3/svg/dynamic/double-struck.js"
+    - "@mathjax/mathjax-newcm-font@4.1.3/svg/dynamic/calligraphic.js"
+    - "@mathjax/mathjax-newcm-font@4.1.3/svg/dynamic/fraktur.js"
+    - "@mathjax/mathjax-newcm-font@4.1.3/svg/dynamic/sans-serif.js"
+    - "@mathjax/mathjax-newcm-font@4.1.3/svg/dynamic/monospace.js"
+    - "@mathjax/mathjax-newcm-font@4.1.3/svg/dynamic/latin.js"
+    - "@mathjax/mathjax-newcm-font@4.1.3/svg/dynamic/math.js"
+    - "@mathjax/mathjax-newcm-font@4.1.3/svg/dynamic/shapes.js"
+
+# Glyphs that few equations use. RefDeck adds one of these files to a card only when an equation
+# in it contains something from "when". scripts/update-mathjax-plugin.sh downloads every file
+# listed here.
+optionalScripts:
+  - file: glyphs-greek.js
+    component: "@mathjax/mathjax-newcm-font@4.1.3/svg/dynamic/greek.js"
+    when: ['\digamma', 'U+0370-0390', 'U+03AA-03B0', 'U+03CA-03D0', 'U+03D7-03EF', 'U+03F7-03FF', 'U+1F00-1FFE']
+  - file: glyphs-cyrillic.js
+    component: "@mathjax/mathjax-newcm-font@4.1.3/svg/dynamic/cyrillic.js"
+    when: ['U+0400-052F']
+  - file: glyphs-symbols.js
+    component: "@mathjax/mathjax-newcm-font@4.1.3/svg/dynamic/symbols.js"
+    when: ['\circledR', 'U+00A1-00A2', 'U+00A9-00AB', 'U+00AE', 'U+00B2-00B3', 'U+00B9-00BF', 'U+2030-2031', 'U+20A1', 'U+20A6', 'U+20A9-20AB', 'U+20B1-20B2', 'U+2100-2109', 'U+2114', 'U+2116-2117', 'U+211E-2123', 'U+212E', 'U+2300-2306']
+  - file: glyphs-symbols-b-i.js
+    component: "@mathjax/mathjax-newcm-font@4.1.3/svg/dynamic/symbols-b-i.js"
+    when: ['\circledR', '\yen', 'U+00A1-00A2', 'U+00A9-00AB', 'U+00AE', 'U+00B2-00B3', 'U+00B9-00BF', 'U+2030-2031', 'U+20A1', 'U+20A6', 'U+20A9-20AB', 'U+20B1-20B2', 'U+2100-2109', 'U+2114', 'U+2116-2117', 'U+211E-2123', 'U+212E', 'U+2300-2306']
+  - file: glyphs-arrows.js
+    component: "@mathjax/mathjax-newcm-font@4.1.3/svg/dynamic/arrows.js"
+    when: ['\Lsh', '\Rsh', '\rightsquigarrow', '\leftrightsquigarrow', 'U+219C-219D', 'U+21A5', 'U+21A7-21A8', 'U+21AD', 'U+21AF-21B5', 'U+21D6-21D9', 'U+21DC-21DF', 'U+21E6-21F4', 'U+27F0-27F4', 'U+2900-297B']

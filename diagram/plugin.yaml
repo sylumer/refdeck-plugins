@@ -1,0 +1,16 @@
+tagName: diagram
+id: com.thoughtasylum.diagram
+displayName: Mermaid Diagram
+description: "Draws flowcharts, sequence diagrams, timelines, and more from a description in words, using Mermaid."
+version: "1.0"
+author: Stephen Millard
+authorWebsite:
+
+# The library bundled in script.js, so Settings > Plugins can offer an update.
+vendor:
+  name: mermaid
+  registry: npm
+  package: mermaid
+  distPath: dist/mermaid.min.js
+  version: 11.16.0
+
