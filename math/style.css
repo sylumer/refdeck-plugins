@@ -15,11 +15,15 @@
     max-width: 100%;
 }
 
-/* MathJax's SVG output paints glyphs via currentColor, so this is the one line that keeps
-   equations readable in both light and dark themes without any MathJax-side config. */
-.refdeck-plugin-math svg * {
-    fill: currentColor;
-    stroke: currentColor;
+/* MathJax draws with the card's text colour, and marks mistakes in red on yellow, which is hard to
+   read. Use the same colours as the error box below. */
+.refdeck-plugin-math svg [data-mml-node="merror"] > g {
+    fill: var(--plugin-math-error-text, #82181a);
+    stroke: var(--plugin-math-error-text, #82181a);
+}
+
+.refdeck-plugin-math svg [data-mml-node="merror"] > rect[data-background] {
+    fill: var(--plugin-math-error-background, #ffebe9);
 }
 
 .refdeck-plugin-math-error {
