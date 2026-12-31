@@ -4,4 +4,4 @@ displayName: Timestamp
 description: "Shows a date and time in the reader's own time zone, with how long ago it was or how long there is to go."
 version: "1.0"
 author: Stephen Millard
-authorWebsite:
+authorWebsite: https://refdeck.thoughtasylum.com

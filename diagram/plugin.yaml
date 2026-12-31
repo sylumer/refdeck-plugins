@@ -4,7 +4,7 @@ displayName: Mermaid Diagram
 description: "Draws flowcharts, sequence diagrams, timelines, and more from a description in words, using Mermaid."
 version: "1.0"
 author: Stephen Millard
-authorWebsite:
+authorWebsite: https://refdeck.thoughtasylum.com
 
 # The library bundled in script.js, so Settings > Plugins can offer an update.
 vendor:

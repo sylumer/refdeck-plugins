@@ -4,7 +4,7 @@ displayName: MathJax Equation
 description: "Shows equations and chemical formulas, written in LaTeX and drawn by MathJax."
 version: "1.0"
 author: Stephen Millard
-authorWebsite:
+authorWebsite: https://refdeck.thoughtasylum.com
 
 # Read by RefDeck's Settings -> Plugins "Check for Update", which rebuilds script.js from
 # prelude, distPath and extraComponents, in that order. Kept in sync with MATHJAX_VERSION by
